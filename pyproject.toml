@@ -6,9 +6,11 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "click>=8.1.8",
+    "httpx>=0.28.1",
     "litellm>=1.87.0",
     "playwright>=1.58.0",
     "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
     "rich>=15.0.0",
 ]
 
@@ -27,4 +29,5 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "test_persona_agent.py"]
+pythonpath = ["."]

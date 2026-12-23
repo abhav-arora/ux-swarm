@@ -38,3 +38,7 @@ htmlcov/
 
 # Web
 web/node_modules/
+artifacts/
+*.local
+.env.*
+!.env.example

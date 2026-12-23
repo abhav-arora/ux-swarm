@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UX Swarm • Run overview</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff2466' d='M20 1 38 11 20 21 2 11zM2 16l18 10 18-10v6L20 32 2 22z'/%3E%3Cpath fill='%23a366ff' d='M2 26l18 10 18-10v4L20 40 2 30z'/%3E%3C/svg%3E">
+<style>/*STYLES*/</style>
+</head>
+<body>
+<div class="shell">
+  <aside id="side">
+    <div class="brand"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+      <defs><linearGradient id="logo" x2=".75" y2="1"><stop stop-color="#ff384e"/><stop offset=".49" stop-color="#ff247b"/><stop offset="1" stop-color="#a366ff"/></linearGradient></defs>
+      <path fill="url(#logo)" d="M20 1 38 11 20 21 2 11zm0 6-8 4 8 4 8-4zM2 16l18 10 18-10v6L20 32 2 22zm0 10 18 10 18-10v4L20 40 2 30z" fill-rule="evenodd"/>
+    </svg>UX Swarm</div>
+    <label class="eyebrow">Workspace</label>
+    <nav id="nav"></nav>
+    <div class="divider"></div>
+    <section id="history"></section>
+    <div class="stretch"></div>
+    <button class="sidebtn" data-do="about"><i data-i="info"></i>About this run</button>
+    <div id="local"></div>
+  </aside>
+  <div class="space">
+    <header>
+      <div class="crumb"><button id="menu" class="icon" data-do="menu" aria-label="Toggle navigation"><i data-i="menu"></i></button>
+        <span class="desktop"><i data-i="layers"></i> Workspace <i data-i="next"></i></span><strong id="crumb">Run overview</strong>
+      </div>
+      <div class="tools"><button class="secondary" id="export" data-do="export"><i data-i="download"></i>Export<span class="desktop"> report</span></button>
+      <button class="primary" data-do="new"><i data-i="plus"></i>New run</button></div>
+    </header>
+    <main><div id="progress" role="status"></div><section id="view"></section></main>
+  </div>
+</div>
+<dialog id="modal"><div id="dialogBody"></div></dialog>
+<div id="toast" role="status"></div>
+<script>const embedded = /*BUNDLE*/;
+/*SCRIPT*/</script>
+</body></html>

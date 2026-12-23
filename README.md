@@ -1,5 +1,13 @@
 # ux-swarm
 
+## Local testing dashboard
+
+Double-click [Start-Lab.cmd](Start-Lab.cmd) on Windows, paste a public website URL, and choose **Start run**. The dashboard uses Chrome and Playwright. **Try a demo** opens the sample sites. Earlier results stay in **Run history**.
+
+The launcher creates a Git-ignored `.env` from [.env.example](.env.example) when missing. Install Ollama and run `ollama pull qwen3:4b` for the default local model. To enable OpenAI or Claude, fill in the matching key in `.env` and restart the launcher, or open **Settings**. Paid calls require confirmation and a budget. If your folder syncs to OneDrive, use the session-only key option in Settings to keep keys out of synced files.
+
+See [LAB.md](LAB.md) for provider selection, local setup, the CLI, and test scope. [PROGRESS.md](PROGRESS.md) records local results. The original UX Swarm commands remain available below.
+
 [![npm](https://img.shields.io/npm/v/ux-swarm)](https://www.npmjs.com/package/ux-swarm)
 [![PyPI](https://img.shields.io/pypi/v/ux-swarm)](https://pypi.org/project/ux-swarm/)
 [![Python](https://img.shields.io/badge/python-3.11+-blue)](https://www.python.org)

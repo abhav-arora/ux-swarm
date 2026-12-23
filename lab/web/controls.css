@@ -1,0 +1,41 @@
+.launchHero .content{max-width:62%}
+.launchHero p{max-width:440px;line-height:1.65;color:#c9bdd9}
+.launch .head{padding:24px 26px 15px}
+.inputs{padding:0 26px 24px}
+#urlBox{display:flex;align-items:center;gap:14px;padding:0 17px;border:1px solid #574165;border-radius:11px;background:#0e0d15}
+#urlBox .ico{color:#cc98ff;width:21px;height:21px}
+#urlBox:focus-within{outline:3px solid #ec26691b;border-color:#f03779}
+#website{background:none;padding:0;border:0;outline:none;min-width:0;height:54px;font-size:16px;width:100%}
+#website::placeholder{color:#968ca8}
+#urlHelp{margin:9px 0 22px}
+.limits{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+.inputs label{display:grid;gap:8px;font-size:13px;color:#dfd9ed;min-width:0;font-weight:550}
+.inputs select,.inputs input[type=number]{width:100%;min-width:0;color:var(--ink);font-size:14px;min-height:43px;padding:9px 12px;border:1px solid #40394e;background:#100f17;border-radius:9px}
+#demo{min-height:54px}
+#providerInfo{background:#201c2b;padding:13px 16px;margin-top:16px;border-radius:11px;font-size:13px;overflow-wrap:anywhere}
+#providerInfo small{display:block;margin-top:1px}
+.launchFoot{padding-top:22px}
+.launchFoot .primary{min-height:44px;padding:0 23px;font-size:14px}
+.stages>.panel{padding:19px 21px;background:linear-gradient(140deg,#19151f,#15131d)}
+.stages h3{display:inline-block;vertical-align:middle;margin-left:11px}
+.stages p{font-size:13px;margin-top:8px}
+#runError:empty,#feedback:empty{display:none}
+#runError{margin-top:14px;font-size:13px}
+#billing{margin-top:14px;padding:17px;border-radius:12px;background:#251b27;border:1px solid #4a2940}
+#billing input[type=number]{max-width:180px}
+#rateHint{margin:8px 0 15px}
+.inputs label.tick,#config label.tick{display:flex;align-items:flex-start;font-size:13px;font-weight:400;gap:10px;cursor:pointer}
+label.tick input[type=checkbox]{width:16px;min-width:16px;height:16px;accent-color:#ed195d;margin:2px 0 0;padding:0}
+#config,#fields{gap:15px;min-width:0}
+#config p{font-size:12.5px}
+#config .row{flex-wrap:nowrap}
+#feedback{font-size:13px;overflow-wrap:anywhere}
+@media(max-width:730px){
+ .launchHero .content{max-width:95%}.launch .head{padding:17px 16px 11px}.inputs{padding:0 16px 18px}
+ .limits{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.limits label:first-child{grid-column:1/-1}
+ .stages{grid-template-columns:1fr;gap:10px}.stages>.panel{padding:15px}
+ .launchFoot{flex-direction:column;align-items:stretch}
+ .launchFoot .primary{width:100%}#urlBox{padding:0 11px;gap:9px}
+ #website{font-size:14px;height:50px}#providerInfo{padding:12px;gap:10px}
+ #providerInfo button{font-size:12px}#config .row button{padding:0 11px}
+}

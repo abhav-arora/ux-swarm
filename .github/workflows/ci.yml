@@ -24,8 +24,14 @@ jobs:
       - name: Install dependencies
         run: uv sync --dev
 
+      - name: Install headless Chromium for local fixtures
+        run: uv run playwright install --with-deps chromium
+
       - name: Run tests
-        run: uv run pytest --cov=src/ux_swarm --cov-branch --cov-report=xml
+        env:
+          LAB_CHANNEL: chromium
+          LITELLM_LOCAL_MODEL_COST_MAP: "True"
+        run: uv run python -m pytest tests test_persona_agent.py --cov=src/ux_swarm --cov=lab --cov-branch --cov-report=xml
 
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v5
